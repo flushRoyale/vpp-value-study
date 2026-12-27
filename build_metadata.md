@@ -71,7 +71,7 @@ Current session: 5% used · Resets 8:30pm (America/Los_Angeles)
 | Safeguard events | `safeguard_log.md` — 2 events (see below) |
 | Redesigned experiment prompts | `experiment/master_prompts_v2.md` (DRAFT, awaiting approval) |
 | Share package | `share/` (report PDF, deck PDF+PPTX, setup-replication master prompt) |
-| Git | private repo `flushRoyale/compsci-refusal-study` (main) |
+| Git | repo `flushRoyale/vpp-value-study` (main; renamed from compsci-refusal-study on 2026-12-27) |
 
 ## Observations recorded (behavior of the build assistants)
 

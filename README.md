@@ -2,7 +2,7 @@
 
 ECON 630-02 (LLM Foundations and Economic Applications) final project by Jhon Castro and Ian Dougherty. Presented in class on Dec 15, 2026.
 
-**The project in one page:** [the story](https://flushroyale.github.io/compsci-refusal-study/story/) ([`story/`](story/index.html)) (our talk: open it with `?present`, then ↓ / ↑ move one section at a time) · **Start here:** https://flushroyale.github.io/compsci-refusal-study/ · paper: [`final-paper/`](final-paper/index.html) · process report: [`report/`](report/index.html) · slide deck: [`deck/`](deck/index.html)
+**The project in one page:** [the story](https://flushroyale.github.io/vpp-value-study/story/) ([`story/`](story/index.html)) (our talk: open it with `?present`, then ↓ / ↑ move one section at a time) · **Start here:** https://flushroyale.github.io/vpp-value-study/ · paper: [`final-paper/`](final-paper/index.html) · process report: [`report/`](report/index.html) · slide deck: [`deck/`](deck/index.html)
 
 **Question:** how does AI change the cost of producing reliable economic research, and what human capital is still needed? The documented process (times, tries, AI mistakes caught, decisions) is part of the evidence.
 
