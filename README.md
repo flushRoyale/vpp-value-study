@@ -1,4 +1,6 @@
-# Beyond Refusal: AI, human capital, and the economics of research production
+# VPP value study: do virtual power plants create value for households?
+
+*Course project title: Beyond Refusal: AI, human capital, and the economics of research production.*
 
 ECON 630-02 (LLM Foundations and Economic Applications) final project by Jhon Castro and Ian Dougherty. Presented in class on Dec 15, 2026.
 
@@ -57,4 +59,5 @@ python3 t7_compare.py --py-stamp <stamp> --r-root ../results/R --pair <py> <r>  
 | `final-paper/` | the written paper (numbers from `final-paper/numbers.py`) |
 | `project/PARALLEL_BUILDS.md` | rules for AI agents and parallel builds |
 | `pivot/` | Ian's page: the pivot and his part |
-| Part 1 files | `plan.md`, `setup.md`, `observations.csv`, `experiment/`, `paper/`, `share/` |
+| Part 1 files | `experiment/` (plan, setup, observations, results template, methodology), `paper/`, `share/` |
+| `course/` | course admin: rubric, progress log, safeguard log, build metadata |
