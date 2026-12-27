@@ -2,11 +2,18 @@
 
 *Course project title: Beyond Refusal: AI, human capital, and the economics of research production.*
 
+**In short**
+- Joining a virtual power plant is worth about $125 a year per household in San Francisco and $306 in New York when homes get no export credit on their own. When they already get the full wholesale price, it is worth $0.
+- So the value comes from market access, not from coordinating the batteries. A bigger battery reserve raises cost and barely helps on the worst day.
+- Two models built separately (R and Python) on real 2026 CAISO and NYISO prices agree on 110 of 110 rows. Household demand and solar are simulated.
+
 ECON 630-02 (LLM Foundations and Economic Applications) final project by Jhon Castro and Ian Dougherty. Presented in class on Dec 15, 2026.
 
 **The project in one page:** [the story](https://flushroyale.github.io/vpp-value-study/story/) ([`story/`](story/index.html)) (our talk: open it with `?present`, then ↓ / ↑ move one section at a time) · **Start here:** https://flushroyale.github.io/vpp-value-study/ · paper: [`final-paper/`](final-paper/index.html) · process report: [`report/`](report/index.html) · slide deck: [`deck/`](deck/index.html)
 
-**Question:** how does AI change the cost of producing reliable economic research, and what human capital is still needed? The documented process (times, tries, AI mistakes caught, decisions) is part of the evidence.
+**Question:** do virtual power plants create value for households, and does that value hold up when prices spike? San Francisco (CAISO) is the main market and New York (NYISO) the comparison.
+
+**Course framing:** the course asked how AI changes the cost of producing reliable economic research, and what human capital is still needed. The documented process (times, tries, AI mistakes caught, decisions) is part of that evidence.
 
 - **Part 1 (Dec 1–5, short):** regular vs abliterated Qwen3.5-9B. The design is in [`project/DESIGN.md`](project/DESIGN.md) and the rules in [`project/RULES.md`](project/RULES.md). Only a pilot was run.
 - **The pivot (Dec 11):** we changed direction in one evening, and that speed is evidence too ([`report/`](report/index.html), "The pivot as evidence").
