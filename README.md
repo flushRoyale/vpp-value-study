@@ -1,23 +1,15 @@
 # VPP value study: do virtual power plants create value for households?
 
-*Course project title: Beyond Refusal: AI, human capital, and the economics of research production.*
-
 **In short**
 - Joining a virtual power plant is worth about $125 a year per household in San Francisco and $306 in New York when homes get no export credit on their own. When they already get the full wholesale price, it is worth $0.
 - So the value comes from market access, not from coordinating the batteries. A bigger battery reserve raises cost and barely helps on the worst day.
 - Two models built separately (R and Python) on real 2026 CAISO and NYISO prices agree on 110 of 110 rows. Household demand and solar are simulated.
 
-ECON 630-02 (LLM Foundations and Economic Applications) final project by Jhon Castro and Ian Dougherty. Presented in class on Dec 15, 2026.
+**Question:** do virtual power plants create value for households, and does that value hold up when prices spike? San Francisco (CAISO) is the main market and New York (NYISO) the comparison.
 
 **The project in one page:** [the story](https://flushroyale.github.io/vpp-value-study/story/) ([`story/`](story/index.html)) (our talk: open it with `?present`, then ↓ / ↑ move one section at a time) · **Start here:** https://flushroyale.github.io/vpp-value-study/ · paper: [`final-paper/`](final-paper/index.html) · process report: [`report/`](report/index.html) · slide deck: [`deck/`](deck/index.html)
 
-**Question:** do virtual power plants create value for households, and does that value hold up when prices spike? San Francisco (CAISO) is the main market and New York (NYISO) the comparison.
-
-**Course framing:** the course asked how AI changes the cost of producing reliable economic research, and what human capital is still needed. The documented process (times, tries, AI mistakes caught, decisions) is part of that evidence.
-
-- **Part 1 (Dec 1–5, short):** regular vs abliterated Qwen3.5-9B. The design is in [`project/DESIGN.md`](project/DESIGN.md) and the rules in [`project/RULES.md`](project/RULES.md). Only a pilot was run.
-- **The pivot (Dec 11):** we changed direction in one evening, and that speed is evidence too ([`report/`](report/index.html), "The pivot as evidence").
-- **Part 2 (main):** virtual power plants. Does grouping household solar and batteries create value, and does it hold up when prices spike? San Francisco (CAISO) is the main market and NYC (NYISO) the comparison. Real 2026 day-ahead prices; demand and solar are simulated.
+ECON 630-02 final project by Jhon Castro and Ian Dougherty, presented in class on Dec 15, 2026. Course context is [below](#course-context).
 
 ## Status (final, Mon Dec 14, 2026)
 
@@ -36,6 +28,18 @@ ECON 630-02 (LLM Foundations and Economic Applications) final project by Jhon Ca
 - **How we present:** from the story page (decision D29): open `story/?present`, then ↓ / ↑ move one section at a time. The deck is the archive.
 - **Caveat:** these are wholesale values, not household bills. In California, homes are already paid for exports through net billing, usually above the wholesale price (Ian fact-checked this against the CPUC avoided-cost documentation). New York is a price comparison only: its 10 kW-per-device rule would keep our 5 kW batteries out even when pooled. Ian's design for modeling that is [`vpp/PROPOSAL_v1.1.md`](vpp/PROPOSAL_v1.1.md), kept as next work.
 - Validation: [`vpp/VALIDATION.md`](vpp/VALIDATION.md). Decisions: [`report/index.html`](report/index.html) (D1–D28). Step log: [`report/process_log.csv`](report/process_log.csv).
+
+## Course context
+
+*Course project title: Beyond Refusal: AI, human capital, and the economics of research production.*
+
+ECON 630-02 (LLM Foundations and Economic Applications) final project by Jhon Castro and Ian Dougherty. Presented in class on Dec 15, 2026.
+
+**Course framing:** the course asked how AI changes the cost of producing reliable economic research, and what human capital is still needed. The documented process (times, tries, AI mistakes caught, decisions) is part of that evidence.
+
+- **Part 1 (Dec 1–5, short):** regular vs abliterated Qwen3.5-9B. The design is in [`project/DESIGN.md`](project/DESIGN.md) and the rules in [`project/RULES.md`](project/RULES.md). Only a pilot was run.
+- **The pivot (Dec 11):** we changed direction in one evening, and that speed is evidence too ([`report/`](report/index.html), "The pivot as evidence").
+- **Part 2 (main):** virtual power plants. Does grouping household solar and batteries create value, and does it hold up when prices spike? San Francisco (CAISO) is the main market and NYC (NYISO) the comparison. Real 2026 day-ahead prices; demand and solar are simulated.
 
 ## Reproduce
 
