@@ -1,26 +1,26 @@
-$ git clone --quiet /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R)
+$ git clone --quiet <repo> <repo>/.agent-scratch/t10_R/repo   (in <repo>/.agent-scratch/t10_R)
 
 [exit 0]
-$ git -c advice.detachedHead=false checkout --quiet 8500fdc   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ git -c advice.detachedHead=false checkout --quiet 8500fdc   (in <repo>/.agent-scratch/t10_R/repo)
 
 [exit 0]
-$ /opt/anaconda3/bin/python3 vpp/data/get_caiso.py clean 2026-04 2026-06 2026-07 2026-08 2026-10   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-04_SLAP_PGSF-APND.csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-06_SLAP_PGSF-APND.csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-07_SLAP_PGSF-APND.csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-08_SLAP_PGSF-APND.csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-10_SLAP_PGSF-APND.csv
+$ /opt/anaconda3/bin/python3 vpp/data/get_caiso.py clean 2026-04 2026-06 2026-07 2026-08 2026-10   (in <repo>/.agent-scratch/t10_R/repo)
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-04_SLAP_PGSF-APND.csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-06_SLAP_PGSF-APND.csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-07_SLAP_PGSF-APND.csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-08_SLAP_PGSF-APND.csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-10_SLAP_PGSF-APND.csv
 
 [exit 0]
-$ /opt/anaconda3/bin/python3 vpp/data/get_nyiso.py clean --zone N.Y.C. 2026-04 2026-06 2026-07 2026-08 2026-10   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-04_N.Y.C..csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-06_N.Y.C..csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-07_N.Y.C..csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-08_N.Y.C..csv
-/Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/data/clean/2026-10_N.Y.C..csv
+$ /opt/anaconda3/bin/python3 vpp/data/get_nyiso.py clean --zone N.Y.C. 2026-04 2026-06 2026-07 2026-08 2026-10   (in <repo>/.agent-scratch/t10_R/repo)
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-04_N.Y.C..csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-06_N.Y.C..csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-07_N.Y.C..csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-08_N.Y.C..csv
+<repo>/.agent-scratch/t10_R/repo/vpp/data/clean/2026-10_N.Y.C..csv
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla -e res <- as.data.frame(testthat::test_dir("tests/testthat", reporter="silent", stop_on_failure=FALSE)); cat("FAILED", sum(res$failed), "SKIPPED", sum(res$skipped), "OK", sum(res$nb) - sum(res$failed), "\n")   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/R)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla -e res <- as.data.frame(testthat::test_dir("tests/testthat", reporter="silent", stop_on_failure=FALSE)); cat("FAILED", sum(res$failed), "SKIPPED", sum(res$skipped), "OK", sum(res$nb) - sum(res$failed), "\n")   (in <repo>/.agent-scratch/t10_R/repo/vpp/R)
 .md for full details
 WARNING: Method setLogCallback is deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
@@ -73,7 +73,7 @@ Includes third-party software components, see THIRD_PARTY_NOTICES.md for full de
 FAILED 0 SKIPPED 0 OK 134 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market sf --month all --profiles py-profiles-1 --alpha 0   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market sf --month all --profiles py-profiles-1 --alpha 0   (in <repo>/.agent-scratch/t10_R/repo)
 ck is deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -133,7 +133,7 @@ Wrote ../results/R/20261214-153546538_56609_py-profiles-1_a0_sf_2026-10
 All T1–T3 and T11 pass: TRUE 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market nyc --month all --profiles py-profiles-1 --alpha 0   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market nyc --month all --profiles py-profiles-1 --alpha 0   (in <repo>/.agent-scratch/t10_R/repo)
 k is deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -193,7 +193,7 @@ Wrote ../results/R/20261214-153620770_56639_py-profiles-1_a0_nyc_2026-10
 All T1–T3 and T11 pass: TRUE 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market sf --month all --profiles py-profiles-1 --alpha 0.5   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market sf --month all --profiles py-profiles-1 --alpha 0.5   (in <repo>/.agent-scratch/t10_R/repo)
  is deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -253,7 +253,7 @@ Wrote ../results/R/20261214-153700642_56654_py-profiles-1_a0.5_sf_2026-10
 All T1–T3 and T11 pass: TRUE 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market nyc --month all --profiles py-profiles-1 --alpha 0.5   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market nyc --month all --profiles py-profiles-1 --alpha 0.5   (in <repo>/.agent-scratch/t10_R/repo)
 is deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -313,7 +313,7 @@ Wrote ../results/R/20261214-153742151_56667_py-profiles-1_a0.5_nyc_2026-10
 All T1–T3 and T11 pass: TRUE 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market sf --month all --profiles py-profiles-1 --alpha 1   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market sf --month all --profiles py-profiles-1 --alpha 1   (in <repo>/.agent-scratch/t10_R/repo)
 ck is deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -373,7 +373,7 @@ Wrote ../results/R/20261214-153808002_56683_py-profiles-1_a1_sf_2026-10
 All T1–T3 and T11 pass: TRUE 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market nyc --month all --profiles py-profiles-1 --alpha 1   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run.R --market nyc --month all --profiles py-profiles-1 --alpha 1   (in <repo>/.agent-scratch/t10_R/repo)
  deprecated: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -433,7 +433,7 @@ Wrote ../results/R/20261214-153833664_56696_py-profiles-1_a1_nyc_2026-10
 All T1–T3 and T11 pass: TRUE 
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run-risk.R sf 2026-04 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/results/R/risk_py-profiles-1_sf_2026-04 py-profiles-1   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run-risk.R sf 2026-04 <repo>/.agent-scratch/t10_R/repo/vpp/results/R/risk_py-profiles-1_sf_2026-04 py-profiles-1   (in <repo>/.agent-scratch/t10_R/repo)
 d: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -487,7 +487,7 @@ Includes third-party software components, see THIRD_PARTY_NOTICES.md for full de
        R2         10   23          -6.4606257           41.01757
 
 [exit 0]
-$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run-risk.R nyc 2026-07 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/results/R/risk_py-profiles-1_nyc_2026-07 py-profiles-1   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/envs/vpp-r/bin/Rscript --vanilla vpp/R/run-risk.R nyc 2026-07 <repo>/.agent-scratch/t10_R/repo/vpp/results/R/risk_py-profiles-1_nyc_2026-07 py-profiles-1   (in <repo>/.agent-scratch/t10_R/repo)
 d: alternative method is setCallback
 Running HiGHS 1.15.1 (git hash: n/a): Copyright (c) 2026 under MIT licence terms
 Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
@@ -541,11 +541,11 @@ Includes third-party software components, see THIRD_PARTY_NOTICES.md for full de
        R2         10   24          -157.88013          -26.79962
 
 [exit 0]
-$ /opt/anaconda3/bin/python3 vpp/analysis/t7_combine_r.py /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
-combined 10 market-months into /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined
+$ /opt/anaconda3/bin/python3 vpp/analysis/t7_combine_r.py <repo>/.agent-scratch/t10_R/r_combined   (in <repo>/.agent-scratch/t10_R/repo)
+combined 10 market-months into <repo>/.agent-scratch/t10_R/r_combined
 
 [exit 0]
-$ /opt/anaconda3/bin/python3 t7_compare.py --pair ../results/python/20261213T090325Z_SF_2026-04 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/SF_2026-04 --pair ../results/python/20261213T090325Z_SF_2026-06 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/SF_2026-06 --pair ../results/python/20261213T090325Z_SF_2026-07 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/SF_2026-07 --pair ../results/python/20261213T090325Z_SF_2026-08 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/SF_2026-08 --pair ../results/python/20261213T090325Z_SF_2026-10 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/SF_2026-10 --pair ../results/python/20261213T090325Z_NYC_2026-04 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/NYC_2026-04 --pair ../results/python/20261213T090325Z_NYC_2026-06 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/NYC_2026-06 --pair ../results/python/20261213T090325Z_NYC_2026-07 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/NYC_2026-07 --pair ../results/python/20261213T090325Z_NYC_2026-08 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/NYC_2026-08 --pair ../results/python/20261213T090325Z_NYC_2026-10 /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/r_combined/NYC_2026-10 --out /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/t7   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo/vpp/python)
+$ /opt/anaconda3/bin/python3 t7_compare.py --pair ../results/python/20261213T090325Z_SF_2026-04 <repo>/.agent-scratch/t10_R/r_combined/SF_2026-04 --pair ../results/python/20261213T090325Z_SF_2026-06 <repo>/.agent-scratch/t10_R/r_combined/SF_2026-06 --pair ../results/python/20261213T090325Z_SF_2026-07 <repo>/.agent-scratch/t10_R/r_combined/SF_2026-07 --pair ../results/python/20261213T090325Z_SF_2026-08 <repo>/.agent-scratch/t10_R/r_combined/SF_2026-08 --pair ../results/python/20261213T090325Z_SF_2026-10 <repo>/.agent-scratch/t10_R/r_combined/SF_2026-10 --pair ../results/python/20261213T090325Z_NYC_2026-04 <repo>/.agent-scratch/t10_R/r_combined/NYC_2026-04 --pair ../results/python/20261213T090325Z_NYC_2026-06 <repo>/.agent-scratch/t10_R/r_combined/NYC_2026-06 --pair ../results/python/20261213T090325Z_NYC_2026-07 <repo>/.agent-scratch/t10_R/r_combined/NYC_2026-07 --pair ../results/python/20261213T090325Z_NYC_2026-08 <repo>/.agent-scratch/t10_R/r_combined/NYC_2026-08 --pair ../results/python/20261213T090325Z_NYC_2026-10 <repo>/.agent-scratch/t10_R/r_combined/NYC_2026-10 --out <repo>/.agent-scratch/t10_R/t7   (in <repo>/.agent-scratch/t10_R/repo/vpp/python)
 {
   "pairs": 10,
   "r_alpha_folders_inconsistent": 0,
@@ -559,6 +559,6 @@ $ /opt/anaconda3/bin/python3 t7_compare.py --pair ../results/python/20261213T090
 }
 
 [exit 0]
-$ /opt/anaconda3/bin/python3 vpp/analysis/program_a/program_a.py   (in /Users/jhon/Documents/School/Fall 2026/CompSci II - refusal study/.agent-scratch/t10_R/repo)
+$ /opt/anaconda3/bin/python3 vpp/analysis/program_a/program_a.py   (in <repo>/.agent-scratch/t10_R/repo)
 
 [exit 0]
