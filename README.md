@@ -7,7 +7,7 @@
 
 **Question:** do virtual power plants create value for households, and does that value hold up when prices spike? San Francisco (CAISO) is the main market and New York (NYISO) the comparison.
 
-**The project in one page:** [the story](https://flushroyale.github.io/vpp-value-study/story/) ([`story/`](story/index.html)) (our talk: open it with `?present`, then ↓ / ↑ move one section at a time) · **Start here:** https://flushroyale.github.io/vpp-value-study/ · paper: [`final-paper/`](final-paper/index.html) · process report: [`report/`](report/index.html) · slide deck: [`deck/`](deck/index.html)
+**The project in one page:** [the story](https://jhonpoolcastro.com/vpp-value-study/story/) ([`story/`](story/index.html)) (our talk: open it with `?present`, then ↓ / ↑ move one section at a time) · **Start here:** https://jhonpoolcastro.com/vpp-value-study/ · paper: [`final-paper/`](final-paper/index.html) · process report: [`report/`](report/index.html) · slide deck: [`deck/`](deck/index.html)
 
 ECON 630-02 final project by Jhon Castro and Ian Dougherty, presented in class on Dec 15, 2026. Course context is [below](#course-context).
 
